@@ -1,53 +1,44 @@
 
 <div align="center">
 
-# FRONTEND PRACTICE LAB
-
-### 999 Independent Frontend Exercises
-
-**Learn · Practice · Experiment · Improve**
-
-A structured collection of frontend development exercises built with HTML5, CSS3, and JavaScript.
+<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:25234A,50:6657A8,100:35B9B0&text=FRONTEND%20DEVELOPMENT%20LAB&fontSize=32&fontColor=FFFFFF&fontAlignY=45&desc=Learn%20%E2%80%A2%20Experiment%20%E2%80%A2%20Build&descSize=15&descAlignY=70&animation=fadeIn" width="100%" alt="Frontend Development Lab banner"/>
 
 <br/>
 
-![HTML5](https://img.shields.io/badge/HTML5-Structure-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-Design-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Logic-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
-![Status](https://img.shields.io/badge/Status-Learning-10B981?style=for-the-badge)
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&duration=3000&pause=1000&color=35B9B0&center=true&vCenter=true&width=600&lines=Welcome+to+my+Frontend+Development+Lab;Learning+through+practice+and+experimentation;Building+skills+one+project+at+a+time" alt="Typing introduction"/>
+
+<br/>
+
+![HTML5](https://img.shields.io/badge/HTML5-E76F51?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-5271B9?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-E9C46A?style=flat-square&logo=javascript&logoColor=242424)
+![Status](https://img.shields.io/badge/Status-Currently_Learning-35B9B0?style=flat-square)
 
 </div>
 
 ---
 
-## 01 — Project Overview
+## ✦ About This Repository
 
-**Frontend Practice Lab** is a personal learning repository containing 999 individual exercises designed to strengthen practical frontend development skills.
+Welcome to my **Frontend Development Lab** — a personal space where I explore web technologies, practice programming concepts, experiment with ideas, and improve my development skills.
 
-Each exercise represents an opportunity to explore concepts, solve problems, experiment with code, and improve development techniques.
+This repository represents my continuous learning journey as a student developer.
 
-### Project Highlights
+My focus is on understanding how websites work, writing better code, and gradually developing the skills needed to build meaningful web experiences.
 
-- 999 individual exercises
-- HTML5, CSS3, and JavaScript
-- Organized exercise directories
-- Practical coding experience
-- Continuous learning and improvement
-- A growing collection of frontend work
+## ✿ Technologies & Tools
 
----
+<div align="center">
 
-## 02 — Technology Stack
+| Technology | Focus |
+|:---:|:---|
+| ![HTML](https://img.shields.io/badge/HTML5-E76F51?style=flat-square&logo=html5&logoColor=white) | Semantic structure and accessibility |
+| ![CSS](https://img.shields.io/badge/CSS3-5271B9?style=flat-square&logo=css3&logoColor=white) | Styling, layouts and responsive design |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-E9C46A?style=flat-square&logo=javascript&logoColor=242424) | Programming logic and interactivity |
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Page structure and semantic markup |
-| CSS3 | Styling, layouts, and responsive design |
-| JavaScript | Interactivity and programming logic |
+</div>
 
----
-
-## 03 — Repository Structure
+## ◈ Repository Structure
 
 ```text
 frontend-practice-lab/
@@ -62,79 +53,75 @@ frontend-practice-lab/
 │   ├── images/
 │   └── previews/
 │
+├── screenshots/
+│
 ├── docs/
 │   ├── roadmap.md
 │   └── progress.md
-│
-├── screenshots/
 │
 ├── README.md
 ├── LICENSE
 └── .gitignore
 ```
 
-*The directory structure may evolve as the repository grows.*
+*The repository structure may evolve as new learning materials and projects are added.*
 
----
+## ✧ Learning Focus
 
-## 04 — Learning Roadmap
+My current learning journey includes:
 
-| Stage | Focus |
-|---|---|
-| 01 | HTML foundations |
-| 02 | Semantic HTML |
-| 03 | CSS fundamentals |
-| 04 | Layout and positioning |
-| 05 | Responsive design |
-| 06 | JavaScript fundamentals |
-| 07 | DOM manipulation |
-| 08 | Events and interactions |
-| 09 | Integrated frontend exercises |
+- Writing clean and semantic HTML.
+- Creating modern layouts with CSS.
+- Exploring responsive web design.
+- Understanding JavaScript fundamentals.
+- Working with DOM manipulation and events.
+- Improving problem-solving skills.
+- Building interactive web experiences.
+- Practicing code organization and maintainability.
 
----
+## ✦ Development Goals
 
-## 05 — Exercise Collection
+| Area | Goal |
+|:---|:---|
+| HTML | Strong semantic foundations |
+| CSS | Responsive and modern interfaces |
+| JavaScript | Better programming logic |
+| UI Design | Clean and consistent layouts |
+| Problem Solving | Independent thinking |
+| Git & GitHub | Professional development workflow |
 
-The repository contains three exercise collections:
+## ✿ Project Philosophy
 
-| Collection | Exercises |
-|---|---:|
-| Collection A | 555 |
-| Collection B | 333 |
-| Collection C | 111 |
-| **Total** | **999** |
+<div align="center">
 
-All exercises use a combination of HTML, CSS, and JavaScript where appropriate.
+**PRACTICE WITH PURPOSE.**
 
----
+**LEARN WITH CURIOSITY.**
 
-## 06 — Development Philosophy
+**BUILD WITH CONFIDENCE.**
 
-This repository follows a practical learning approach:
+</div>
 
-- Write code consistently.
-- Understand concepts through implementation.
-- Experiment with different solutions.
-- Keep exercises organized.
-- Improve code quality over time.
-- Document progress honestly.
+I believe that programming is a continuous process of learning, experimenting, making improvements, and discovering better solutions.
 
----
+Every project is an opportunity to grow.
 
-## 07 — About the Developer
+## ◈ About the Developer
 
-I am a student developer learning frontend development and building practical experience through independent coding exercises.
+I'm a **student developer** currently learning frontend development and exploring the world of software engineering.
 
-My current learning focus includes HTML5, CSS3, and JavaScript.
+I enjoy learning new concepts, experimenting with code, and turning ideas into practical projects.
 
-**My goal:** Develop strong programming foundations and gradually grow into a professional software developer.
+My long-term goal is to become a skilled software developer through consistent learning and hands-on experience.
 
 ---
 
 <div align="center">
 
-### BUILDING SKILLS, ONE EXERCISE AT A TIME.
+### Thanks for visiting my repository!
 
-**Frontend Practice Lab**
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:35B9B0,50:6657A8,100:25234A&section=footer" width="100%" alt="Decorative footer"/>
+
+**LEARN · CREATE · EVOLVE**
 
 </div>
